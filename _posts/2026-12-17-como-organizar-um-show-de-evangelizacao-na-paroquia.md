@@ -36,6 +36,8 @@ muda tudo:
 - **Praça ou adro**: o maior público, e o maior trabalho. Precisa de palco, energia, autorização
   da prefeitura e plano para chuva.
 
+{% include post-convite.html %}
+
 ## 3. Som, palco e energia
 
 É a parte que mais dá errado quando fica para a última hora. Combine por escrito quem fornece o

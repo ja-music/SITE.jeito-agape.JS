@@ -1,13 +1,13 @@
 ---
 layout: post
-title: "O que é EJC: como funciona o Encontro de Jovens com Cristo"
+title: "EJC: o que é, como funciona e o que acontece no encontro"
 date: 2026-11-05 05:00:00 -0300
 author: "Beto Ferreira"
 category: "Eventos"
 servico: banda-para-retiro
 image: "/assets/blog/capa-ejc.jpg"
 og_image: "/assets/blog/capa-ejc-og.jpg"
-description: "EJC é o Encontro de Jovens com Cristo, um fim de semana de retiro feito por jovens da paróquia para jovens. Como funciona, quem participa e como a música entra."
+description: "EJC é o Encontro de Jovens com Cristo, um retiro de fim de semana. Veja o que acontece em cada dia, quem pode fazer, como se inscrever e o que levar."
 faq: [ev-ejc-o-que-e, ev-ejc-quem-participa, ev-ejc-musica]
 ---
 
@@ -80,6 +80,12 @@ canção, e o ministério que serve o encontro precisa conhecer o roteiro inteir
 - **Adoração**: canções lentas, repetidas com calma e com espaço de silêncio, para o jovem ficar
   diante do Santíssimo sem pressa.
 - **Envio**: louvor forte, para o encontrista sair cantando o que viveu.
+
+{% include post-convite.html %}
+
+Se você está na equipe que prepara o encontro, veja também
+[como organizar um retiro de jovens na paróquia](/blog/2026/11/19/como-organizar-um-retiro-de-jovens-na-paroquia/),
+com prazos, equipes e programação.
 
 Escrevemos um texto só sobre
 [como montar o repertório de um evento de evangelização](/blog/2026/10/25/repertorio-para-eventos-de-evangelizacao/),

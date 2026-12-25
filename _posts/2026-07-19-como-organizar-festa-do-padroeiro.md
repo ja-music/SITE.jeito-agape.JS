@@ -37,7 +37,10 @@ Três coisas para resolver logo na primeira reunião:
   o que vem depois, principalmente estrutura e autorização.
 
 Definido isso, **avise o pároco e ponha no calendário da paróquia antes de qualquer outra
-coisa**. Parece óbvio, mas é o passo que mais gera retrabalho quando é pulado.
+coisa**. Parece óbvio, mas é o passo que mais gera retrabalho quando é pulado. Se ainda falta
+conferir o dia do santo, veja o
+[calendário de festas de padroeiro](/blog/2026/12/03/calendario-de-festas-de-padroeiro/), com o
+mês em que a organização de cada uma deve começar.
 
 ## O cronograma reverso
 
@@ -132,7 +135,9 @@ antecedência:
 - Quanto tempo há para passagem de som **antes** do público chegar — e blinde esse horário.
 - Se a missa e o show usam o mesmo sistema ou se há troca no meio.
 
-Meia hora de passagem de som combinada e respeitada evita duas horas de problema depois.
+Meia hora de passagem de som combinada e respeitada evita duas horas de problema depois. Se a
+festa tem noite de show, detalhamos palco, energia e roteiro em
+[como organizar um show de evangelização](/blog/2026/12/17/como-organizar-um-show-de-evangelizacao-na-paroquia/).
 
 ## Divulgação que funciona em paróquia
 

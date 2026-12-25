@@ -30,6 +30,8 @@ Comece quatro meses antes do dia do santo. É o tempo de:
 - **2 meses antes**: cartaz, redes da paróquia, avisos nas Missas, convite às paróquias vizinhas.
 - **1 mês antes**: ensaios da liturgia, escala dos voluntários, som e estrutura confirmados.
 
+{% include post-convite.html %}
+
 ## Primeiro semestre
 
 | Data | Padroeiro | Começar em |
@@ -108,6 +110,7 @@ data está no calendário litúrgico da diocese, e a regra dos quatro meses vale
 ## A atração da festa
 
 A noite de show da festa do padroeiro é o que mais lota o adro, e é a reserva que mais cedo
-esgota na agenda de quem toca. Se a sua comissão quer louvor ao vivo na novena ou na noite
+esgota na agenda de quem toca. Para preparar essa noite, veja
+[como organizar um show de evangelização](/blog/2026/12/17/como-organizar-um-show-de-evangelizacao-na-paroquia/). Se a sua comissão quer louvor ao vivo na novena ou na noite
 principal, [veja como servimos nas festas de padroeiro](/banda-para-festa-de-padroeiro/) e
 entre em contato com a data em mãos: respondemos com a disponibilidade no mesmo dia.

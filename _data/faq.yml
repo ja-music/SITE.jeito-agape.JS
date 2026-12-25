@@ -289,3 +289,95 @@
     Acolhida e abertura com animação, Palavra e pregação curta, bloco de louvor, Terço ou oração
     dos fiéis, adoração ao Santíssimo com cantos lentos e silêncio, intercessão e cura, e envio
     com louvor forte e a bênção final ou a Missa.
+
+- id: ev-quermesse-o-que-e
+  pergunta: "O que é quermesse?"
+  resposta: >-
+    É a festa de barracas da paróquia, com comida, brincadeiras e música, feita por
+    voluntários para reunir a comunidade e arrecadar para uma obra. Pode acompanhar a festa
+    do padroeiro, as festas juninas ou acontecer sozinha.
+
+- id: ev-quermesse-autorizacao
+  pergunta: "Quermesse de igreja precisa de autorização?"
+  resposta: >-
+    Em geral, sim, e as regras mudam de cidade para cidade. Consulte a prefeitura sobre
+    alvará, uso da rua, som e alimentos, e o Corpo de Bombeiros sobre público, tendas, palco
+    e gás. Pergunte com dois ou três meses de folga.
+
+- id: ev-quermesse-barracas
+  pergunta: "Quais barracas fazer na quermesse?"
+  resposta: >-
+    Comece com poucas: caldos, salgados, doces, bebidas e uma brincadeira para as crianças.
+    Dê um responsável a cada barraca e prefira o que dá para adiantar na véspera, para a
+    fila andar.
+
+- id: ev-corpus-o-que-e
+  pergunta: "O que se celebra em Corpus Christi?"
+  resposta: >-
+    A solenidade do Corpo e Sangue de Cristo, presente na Eucaristia. O dia tem Missa e, em
+    muitas paróquias, procissão com o Santíssimo por ruas enfeitadas com tapetes.
+
+- id: ev-corpus-quando
+  pergunta: "Quando é Corpus Christi em 2027?"
+  resposta: >-
+    Na quinta-feira, 27 de maio de 2027. A data muda todo ano porque depende da Páscoa: é
+    celebrada sessenta dias depois do domingo de Páscoa, que em 2027 cai em 28 de março.
+
+- id: ev-corpus-tapete
+  pergunta: "Que material usar no tapete de Corpus Christi?"
+  resposta: >-
+    Serragem colorida, sal grosso, areia, pó de café usado, casca de ovo triturada, flores e
+    folhas. Risque o desenho com giz, preencha do centro para as bordas e borrife um pouco
+    de água para o vento não levar.
+
+- id: ev-junina-santos
+  pergunta: "Quais são os santos das festas juninas?"
+  resposta: >-
+    Santo Antônio, em 13 de junho, São João Batista, em 24 de junho, e São Pedro, em 29 de
+    junho, dia em que a Igreja celebra também São Paulo.
+
+- id: ev-junina-quando-comecar
+  pergunta: "Quando começar a organizar a festa junina da paróquia?"
+  resposta: >-
+    Em março. É quando ainda há sábados livres em junho e tempo para consultar as
+    autorizações, reservar som e música, ensaiar a quadrilha e dividir as barracas.
+
+- id: ev-junina-musica
+  pergunta: "Que música colocar na festa junina da igreja?"
+  resposta: >-
+    Forró e modinhas de São João na quadrilha e, no bloco ao vivo, louvor animado com
+    canções que o povo conhece. Um momento curto de oração lembra que a festa é dos santos.
+
+- id: ev-novena-temas
+  pergunta: "Como escolher os temas da novena do padroeiro?"
+  resposta: >-
+    Escolha com o pároco um fio condutor e divida em nove: a vida do santo, as bem-
+    aventuranças com uma noite de conclusão, uma intenção por noite ou o tema do ano da
+    diocese.
+
+- id: ev-novena-estrutura
+  pergunta: "Como é uma noite de novena?"
+  resposta: >-
+    Fora da Missa, um caminho simples é acolhida, oração da novena, leitura e pregação
+    curta, preces, ladainha ou hino do padroeiro e bênção, em cerca de uma hora. Muitas
+    paróquias rezam a novena dentro da Missa.
+
+- id: ev-grupo-o-que-e
+  pergunta: "O que é um grupo de oração?"
+  resposta: >-
+    Uma comunidade que se encontra com frequência, em geral toda semana, para louvar, ouvir
+    a Palavra e rezar uns pelos outros. É muito conhecido pela Renovação Carismática
+    Católica.
+
+- id: ev-grupo-quantas-pessoas
+  pergunta: "Quantas pessoas precisa para começar um grupo de oração?"
+  resposta: >-
+    Poucas. Duas ou três pessoas fiéis já podem rezar juntas e procurar o pároco para
+    combinar dia, local e acompanhamento. O mais importante é manter o mesmo dia e a mesma
+    hora.
+
+- id: ev-grupo-roteiro
+  pergunta: "Qual é o roteiro de um grupo de oração?"
+  resposta: >-
+    Em cerca de uma hora e meia: acolhida, louvor, Palavra e pregação, oração com silêncio e
+    pedidos, partilha ou testemunho, avisos e envio.

@@ -7,7 +7,7 @@ service_type: "Animação musical de retiro e EJC"
 order: 3
 icon: mountain
 faq: [antecedencia, quantas-pessoas, som-estrutura, duracao]
-related_posts: []
+related_posts: [o-que-e-ejc-encontro-de-jovens-com-cristo, como-organizar-um-retiro-de-jovens-na-paroquia, retiro-de-carnaval-o-que-e-e-como-organizar]
 whatsapp_text: "Olá, a paz esteja sempre conosco!\n\nEstamos preparando um retiro (ou EJC) e gostaríamos de convidar o Jeito Ágape para o louvor e a adoração, para que todos vivam um encontro profundo com Deus.\n\nDetalhes do evento:\nCidade:\nData:\n\nDeus abençoe a missão de vocês!"
 permalink: /banda-para-retiro/
 short: "Retiros e EJC"

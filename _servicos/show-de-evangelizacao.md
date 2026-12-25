@@ -7,7 +7,7 @@ service_type: "Show de evangelização"
 order: 1
 icon: mic
 faq: [duracao, som-estrutura, tipos-de-evento, convite]
-related_posts: [como-organizar-festa-do-padroeiro]
+related_posts: [como-organizar-um-show-de-evangelizacao-na-paroquia, repertorio-para-eventos-de-evangelizacao, como-organizar-festa-do-padroeiro]
 whatsapp_text: "Olá, a paz esteja sempre conosco!\n\nGostaria de convidar o Jeito Ágape para um show de evangelização na nossa comunidade, para que mais pessoas possam se encontrar com Jesus pela música.\n\nDetalhes do evento:\nCidade:\nData:\n\nDeus abençoe a missão de vocês!"
 permalink: /show-de-evangelizacao/
 short: "Shows de evangelização"

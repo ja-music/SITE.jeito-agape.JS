@@ -76,6 +76,8 @@ Se a paróquia não tem um ministério para o fim de semana todo, um ministério
 repertório, o som de palco e a experiência de muitos retiros.
 [Veja como servimos em retiros e encontros](/banda-para-retiro/).
 
+{% include post-convite.html %}
+
 ## 7. Depois do retiro
 
 O retiro termina no domingo, a caminhada não. Marque a primeira reunião do grupo para a semana

@@ -7,7 +7,7 @@ service_type: "Animação musical de festa de padroeiro"
 order: 2
 icon: calendar
 faq: [antecedencia, som-estrutura, duracao, convite]
-related_posts: [como-organizar-festa-do-padroeiro, quanto-custa-banda-para-missa-festa-paroquial]
+related_posts: [como-organizar-festa-do-padroeiro, calendario-de-festas-de-padroeiro, quanto-custa-banda-para-missa-festa-paroquial]
 whatsapp_text: "Olá, a paz esteja sempre conosco!\n\nEstamos preparando a festa do padroeiro da nossa paróquia e gostaríamos de convidar o Jeito Ágape para louvar a Deus com a nossa comunidade.\n\nDetalhes do evento:\nCidade:\nData:\n\nDeus abençoe a missão de vocês!"
 permalink: /banda-para-festa-de-padroeiro/
 short: "Festa do padroeiro"
