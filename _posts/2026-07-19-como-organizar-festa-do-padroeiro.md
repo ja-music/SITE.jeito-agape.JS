@@ -51,7 +51,7 @@ perde — e é o que separa a festa tranquila da festa no sufoco.
 
 - Formar a comissão e definir o coordenador geral.
 - Definir o formato e fazer o orçamento (mesmo que rascunho).
-- **Reservar as atrações musicais.** Bandas e ministérios de música fecham a agenda com meses
+- **Reservar as atrações musicais.** Os ministérios de música fecham a agenda com meses
   de antecedência — especialmente entre maio e outubro, que é a temporada de festas. Se você
   quer alguém específico, é agora.
 - Levantar o que precisa de autorização: uso de praça pública, alvará, som até determinada
@@ -84,6 +84,9 @@ perde — e é o que separa a festa tranquila da festa no sufoco.
 
 - Reconfirmar **todos** os fornecedores. Um por um.
 - Montar o cronograma hora a hora do dia, por escrito, e mandar no grupo.
+
+{% include post-ligado.html url="/blog/2027/01/07/programacao-da-festa-do-padroeiro-modelo/" antes="Para não começar do zero, use o" texto="modelo de programação da festa do padroeiro" %}
+
 - Definir quem é o responsável por cada chave: igreja, salão, portão, quadro de energia.
 - Separar troco, maquininha e um caixa de reserva.
 

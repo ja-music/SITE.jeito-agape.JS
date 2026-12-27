@@ -1,18 +1,23 @@
 ---
 layout: post
-title: "Quaresma: O Tempo Favorável para a Conversão do Coração"
+title: "Quaresma: o que é, quando começa e como viver os 40 dias"
+titulo_seo: "Quaresma 2027: quando começa e como viver os 40 dias"
 date: 2026-02-18
 author: "Beto Ferreira"
 category: "Espiritualidade"
 image: "/assets/blog/quaresma.png"
 og_image: "/assets/blog/quaresma-og.png"
-description: "Quaresma: quando começa, quando termina, o que a Igreja pede no Catecismo e como viver os 40 dias com oração, jejum e caridade."
-keywords: "quaresma, quaresma 2026, quando começa a quaresma, quarta-feira de cinzas, o que é quaresma, tempo litúrgico, oração jejum caridade, catecismo quaresma, semana santa 2026, tríduo pascal, páscoa 2026, católico, igreja católica"
+description: "A Quaresma de 2027 começa em 10 de fevereiro, Quarta-feira de Cinzas. Veja o que ela é, as datas, o que a Igreja pede e como viver oração, jejum e caridade."
+faq: [fe-quaresma-quando, fe-quaresma-jejum, fe-quaresma-carne]
 ---
+
+A Quaresma é o tempo de quarenta dias em que a Igreja se prepara para a Páscoa, com oração, jejum e
+caridade. Começa na Quarta-feira de Cinzas, que em 2027 cai em **10 de fevereiro**, e termina na
+Quinta-feira Santa, **25 de março**, antes da Missa da Ceia do Senhor.
 
 > *"Rasgai o vosso coração, e não as vossas vestes; e convertei-vos ao Senhor, vosso Deus, porque Ele é clemente e misericordioso, paciente e rico em bondade."* — Joel 2, 13
 
-Hoje é Quarta-feira de Cinzas. A Igreja inteira inicia sua caminhada rumo à **Páscoa do Senhor** — e esta passagem do profeta Joel, proclamada na liturgia de hoje, resume o que esse tempo nos pede: **uma conversão que nasce de dentro**, não de fora. Não é sobre aparência nem sobre cumprir regras por obrigação. É sobre rasgar o coração diante de Deus e deixar que Ele o reconstrua.
+Esta passagem do profeta Joel, proclamada na Quarta-feira de Cinzas, abre a nossa caminhada rumo à **Páscoa do Senhor** e resume o que esse tempo nos pede: **uma conversão que nasce de dentro**, não de fora. Não é sobre aparência nem sobre cumprir regras por obrigação. É sobre rasgar o coração diante de Deus e deixar que Ele o reconstrua.
 
 ## A Páscoa: o centro de tudo
 
@@ -32,13 +37,19 @@ A Quaresma é um *kairós*. A Igreja, como mãe sábia, sabe que somos corpo e a
 
 O número 40 carrega um peso forte nas Escrituras: os **40 dias de dilúvio** (Gn 7, 4), os **40 anos de Israel no deserto** (Nm 14, 33), os **40 dias de Moisés no Sinai** (Ex 24, 18) e os **40 dias de Jesus no deserto** antes de iniciar sua missão pública (Mt 4, 1-2). Sempre um tempo de provação, purificação e encontro com Deus.
 
-## Datas da Quaresma 2026
+## Datas da Quaresma 2027
 
-- **18/02** — Quarta-feira de Cinzas (início da Quaresma)
-- **29/03** — Domingo de Ramos (início da Semana Santa)
-- **02/04** — Quinta-feira Santa (fim da Quaresma / início do Tríduo Pascal)
-- **03/04** — Sexta-feira Santa (Paixão do Senhor)
-- **05/04** — Domingo de Páscoa (Ressurreição do Senhor)
+- **10 de fevereiro**: Quarta-feira de Cinzas, início da Quaresma
+- **21 de março**: Domingo de Ramos, início da Semana Santa
+- **25 de março**: Quinta-feira Santa, fim da Quaresma e início do Tríduo Pascal
+- **26 de março**: Sexta-feira Santa, Paixão do Senhor
+- **28 de março**: Domingo de Páscoa, Ressurreição do Senhor
+
+As datas mudam todo ano, porque acompanham a Páscoa. A Campanha da Fraternidade de 2027, que a
+Igreja no Brasil vive na Quaresma, tem como tema "Fraternidade e o cuidado das crianças"
+([CNBB](https://campanhas.cnbb.org.br/campanha-da-fraternidade/)).
+
+{% include post-ligado.html url="/blog/2027/02/25/semana-santa-2027-datas-e-significado/" antes="Para acompanhar os últimos dias de perto, leia" texto="o que a Igreja celebra em cada dia da Semana Santa" %}
 
 ## O diagnóstico de São João: a raiz do problema
 
@@ -83,11 +94,13 @@ O Catecismo confirma que esses três pilares são o caminho concreto da convers�
 
 ### Na prática, a Igreja pede:
 
-De acordo com o Código de Direito Canônico (cânones 1250-1253):
+De acordo com o Código de Direito Canônico (cânones 1250 a 1253):
 
-- **Abstinência de carne**: em todas as sextas-feiras da Quaresma (a partir dos 14 anos)
-- **Jejum**: na Quarta-feira de Cinzas e na Sexta-feira Santa (entre 18 e 59 anos) — apenas uma refeição plena no dia
-- **Penitência livre**: todos os dias da Quaresma, segundo a consciência de cada um
+- **Jejum e abstinência de carne**: na Quarta-feira de Cinzas e na Sexta-feira Santa. O jejum, com uma só refeição completa no dia, obriga dos 18 aos 59 anos; a abstinência, a partir dos 14.
+- **Sextas-feiras**: todas as sextas do ano são dias de penitência, e as da Quaresma ainda mais. A regra geral é a abstinência de carne, e a conferência dos bispos de cada país pode permitir outra penitência no lugar, como uma obra de caridade ou um exercício de piedade. Na dúvida, pergunte ao seu pároco.
+- **Penitência livre**: todos os dias da Quaresma, segundo a consciência de cada um.
+
+Quem está doente, grávida ou precisa se alimentar por causa de um tratamento cuida primeiro da saúde. Deus vê o coração.
 
 ## Morrer para ressuscitar
 
@@ -105,6 +118,11 @@ A Quaresma nos convida a enterrar aquilo que nos impede de ser quem Deus sonhou.
 - **Vá à Confissão** — o Sacramento da Reconciliação é o grande presente da Quaresma
 - **Pratique uma caridade real** — visite alguém, doe algo, perdoe quem te magoou
 - **Leia o Evangelho do dia** — acompanhe a liturgia diária
+
+Para rezar com o Evangelho neste tempo, escrevemos uma reflexão sobre
+[Zaqueu e a conversão que começa no olhar de Cristo](/blog/2026/02/23/a-conversao-que-comeca-no-olhar-de-cristo/).
+
+{% include post-ligado.html url="/blog/2027/01/14/o-que-cantar-na-quaresma/" antes="Se você serve na música da sua paróquia, veja também" texto="o que cantar na Quaresma" %}
 
 <div class="refs-section">
 <h2>Veja mais</h2>
@@ -137,13 +155,6 @@ A Quaresma nos convida a enterrar aquilo que nos impede de ser quem Deus sonhou.
       <span class="ref-source">Pe. Paulo Ricardo · YouTube</span>
     </div>
   </a>
-  <a href="https://www.youtube.com/watch?v=q15tf6gg83M" target="_blank" rel="noopener noreferrer" class="ref-card">
-    <div class="ref-icon">{% include icon.html name="play" %}</div>
-    <div class="ref-text">
-      <span class="ref-title">Plano de vida para todo católico em 2026</span>
-      <span class="ref-source">Pe. Douglas Pinheiro · YouTube</span>
-    </div>
-  </a>
   <a href="https://www.youtube.com/watch?v=FRay_fToldY" target="_blank" rel="noopener noreferrer" class="ref-card">
     <div class="ref-icon">{% include icon.html name="play" %}</div>
     <div class="ref-text">
@@ -156,7 +167,7 @@ A Quaresma nos convida a enterrar aquilo que nos impede de ser quem Deus sonhou.
 
 ---
 
-A Quaresma começa hoje. Não amanhã, não na semana que vem. **Hoje.** E com ela, uma nova chance de voltar para casa — como o filho pródigo que, caindo em si, disse: *"Vou me levantar e ir ter com meu Pai"* (Lc 15, 18).
+A conversão não precisa esperar a data certa. Pode começar **hoje**, com um passo pequeno. A Quaresma é uma nova chance de voltar para casa — como o filho pródigo que, caindo em si, disse: *"Vou me levantar e ir ter com meu Pai"* (Lc 15, 18).
 
 Que este *kairós* de Deus nos transforme — e que possamos chegar à Páscoa com o coração renovado, livres da mundanidade, prontos para a alegria da Ressurreição.
 

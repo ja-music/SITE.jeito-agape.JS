@@ -74,10 +74,12 @@ Quero fechar esse artigo falando do Padre Léo. Tem uma pregação dele que semp
 
 Às vezes a gente nem se preocupa se aquilo ali tem esse carimbo. Mas talvez seja algo que merecesse mais a nossa atenção. Na sua oração desta noite, leve essa pergunta com você.
 
+E, se quiser continuar a conversa, leia sobre [Zaqueu e a conversão que começa no olhar de Cristo](/blog/2026/02/23/a-conversao-que-comeca-no-olhar-de-cristo/): ele também estava no meio da multidão quando Jesus o chamou pelo nome.
+
 ---
 
 Bom, por hoje é isso, meus irmãos. Deus abençoe, fiquem com Deus, e nos encontramos na Eucaristia. Forte abraço.
 
-E se esse artigo fez sentido pra você, deixa aí nos comentários ou nos mande uma mensagem — vai ser uma grande bênção poder conversar com você.
+E se esse artigo fez sentido pra você, manda uma mensagem pra gente no [Instagram](https://www.instagram.com/jeitoagape) ou pela [página de contato](/contato/) — vai ser uma grande bênção poder conversar com você.
 
 Amor e paz.

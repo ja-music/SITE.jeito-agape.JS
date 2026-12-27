@@ -54,6 +54,9 @@ Comece quatro meses antes do dia do santo. É o tempo de:
 | 27 de junho | Nossa Senhora do Perpétuo Socorro | fevereiro |
 | 29 de junho | São Pedro e São Paulo | fevereiro |
 
+Em 2027, 25 de março é Quinta-feira Santa. Por isso a solenidade da Anunciação passa para a segunda-feira
+depois da oitava da Páscoa, **5 de abril**.
+
 ## Segundo semestre
 
 | Data | Padroeiro | Começar em |

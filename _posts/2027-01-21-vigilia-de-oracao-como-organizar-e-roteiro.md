@@ -5,6 +5,7 @@ titulo_seo: "Vigília de oração na paróquia: como organizar e roteiro"
 date: 2027-01-21 05:00:00 -0300
 author: "Beto Ferreira"
 category: "Eventos"
+servico: banda-para-retiro
 image: "/assets/blog/capa-vigilia-de-oracao.jpg"
 og_image: "/assets/blog/capa-vigilia-de-oracao-og.jpg"
 description: "Vigília de oração é uma noite inteira, ou parte dela, de oração em comunidade. Como organizar, quem faz o quê e um roteiro por blocos, da acolhida à bênção final."
@@ -68,6 +69,7 @@ assembleia às 22h; um que só adora não a reúne às 20h. Escrevemos
 [sete dicas para montar o repertório de um evento](/blog/2026/10/25/repertorio-para-eventos-de-evangelizacao/)
 pensando nisso, e os discos de onde tiramos as canções.
 
-Se a sua paróquia está preparando uma vigília e quer um ministério para a noite toda,
-[veja como servimos em retiros, encontros e vigílias](/banda-para-retiro/) e fale com a gente
-com a data em mãos.
+{% include post-convite.html %}
+
+Que a sua comunidade encontre o Senhor nessa noite. Se já fizeram uma vigília, conta pra gente como
+foi.
