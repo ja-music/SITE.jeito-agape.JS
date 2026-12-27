@@ -5,7 +5,7 @@
  * Entradas:
  *   - assets/src/** /*.{jpg,jpeg,png}  (originais novos — a pasta "src" não entra na chave)
  *   - lista legada: hero1/hero2/confiar-album/agenda/Beto/Delliz, assets/blog/* (sem *-og.*)
- *   - assets/wallpapers/** /*.png  → só miniaturas (480 e 960); o original fica intocado (é download)
+ *   - assets/wallpapers/** /*.{png,jpg}  → só miniaturas (480 e 960); o original fica intocado (é download)
  *
  * Saídas:
  *   - assets/img/<key>.<hash8>-<w>.{avif,webp,jpg|png}  (git-ignored, gerado no CI)
@@ -125,7 +125,7 @@ async function collectInputs() {
   }
 
   for (const file of await walk(path.join(ASSETS, 'wallpapers'))) {
-    if (/\.png$/i.test(file)) add(file, true);
+    if (IMAGE_RE.test(file)) add(file, true);
   }
 
   const seen = new Map();

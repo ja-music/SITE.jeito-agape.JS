@@ -4,6 +4,7 @@ title: "Ministério de música católica: o que é, o que faz e como participar"
 date: 2026-10-03 22:00:00 -0300
 author: "Beto Ferreira"
 category: "Ministério"
+servico: show-de-evangelizacao
 image: "/assets/blog/capa-ministerio-de-musica.jpg"
 og_image: "/assets/blog/capa-ministerio-de-musica-og.jpg"
 description: "Ministério de música católica é o grupo que serve a liturgia e a evangelização pela música. O que faz, a diferença para coral e banda e como formar um."
@@ -155,6 +156,8 @@ O que fica do lado de quem convida, em geral, é a sonorização, a estrutura e 
 Escrevemos dois guias práticos sobre isso:
 [o que a comissão precisa organizar para a música ao vivo]({% post_url 2026-07-19-quanto-custa-banda-para-missa-festa-paroquial %})
 e [como organizar a festa do padroeiro]({% post_url 2026-07-19-como-organizar-festa-do-padroeiro %}).
+
+{% include post-convite.html %}
 
 ### No caso do Jeito Ágape
 

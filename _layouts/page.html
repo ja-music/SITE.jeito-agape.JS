@@ -35,25 +35,20 @@ layout: default
   </div>
   {%- endif %}
 
-  <div class="wrap-4xl mx-auto wrap-pagina page-body">
-    <div class="post-content">
-      {{ content }}
-    </div>
-  </div>
-
   {%- if page.schema == "agenda" %}
   {%- assign passados = 0 %}{% for ev in site.data.agenda %}{% assign d = ev.data | date: "%Y%m%d" %}{% if d < hoje %}{% assign passados = passados | plus: 1 %}{% endif %}{% endfor %}
   {%- if passados > 0 %}
   <section class="page-section page-section--alt" aria-labelledby="ja-t">
     <div class="wrap-4xl mx-auto">
-      <h2 class="section-title" id="ja-t">Já aconteceu</h2>
+      <h2 class="section-title" id="ja-t">Por onde passamos</h2>
       <div class="accent-bar"></div>
+      <p class="section-subtitle text-center">Missões dos últimos doze meses</p>
       <div class="agenda-list mt-8">
         {%- for ev in site.data.agenda reversed %}{% assign d = ev.data | date: "%Y%m%d" %}{% if d < hoje %}
         <div class="agenda-item past">
           <div class="agenda-date"><div class="day">{% include data-pt.html data=ev.data formato="dia" %}</div><div class="month">{% include data-pt.html data=ev.data formato="mes" %}</div></div>
           <div class="agenda-divider"></div>
-          <div class="agenda-info"><h3>{{ ev.nome }} <span class="agenda-status">Realizada</span></h3><div class="agenda-details"><span>{{ ev.horario }}</span><span class="dot">&middot;</span><span>{{ ev.local }}{% if ev.cidade %}, {{ ev.cidade }}{% if ev.uf %} - {{ ev.uf }}{% endif %}{% endif %}</span></div></div>
+          <div class="agenda-info"><h3>{{ ev.nome }} <span class="agenda-status">Realizada em {{ ev.data | date: "%Y" }}</span></h3><div class="agenda-details"><span>{{ ev.local }}{% if ev.cidade %}, {{ ev.cidade }}{% if ev.uf %} - {{ ev.uf }}{% endif %}{% endif %}</span></div></div>
         </div>
         {%- endif %}{% endfor %}
       </div>
@@ -61,6 +56,12 @@ layout: default
   </section>
   {%- endif %}
   {%- endif %}
+
+  <div class="wrap-4xl mx-auto wrap-pagina page-body">
+    <div class="post-content">
+      {{ content }}
+    </div>
+  </div>
 
   {%- if page.schema == "contact" %}
   <section class="page-section" aria-label="Canais de contato">

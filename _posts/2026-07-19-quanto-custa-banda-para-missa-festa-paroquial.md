@@ -4,6 +4,7 @@ title: "Música ao vivo na festa da paróquia: o que a comissão precisa organiz
 date: 2026-07-19 10:00:00 -0300
 author: "Beto Ferreira"
 category: "Eventos"
+servico: banda-para-festa-de-padroeiro
 image: "/assets/blog/capa-quanto-custa.jpg"
 og_image: "/assets/blog/capa-quanto-custa-og.jpg"
 description: "Som, estrutura, horários e a conversa com o ministério: o que a comissão da festa do padroeiro deixa pronto para a música ao vivo dar certo."
@@ -87,6 +88,8 @@ O que pedimos é o que está fora da nossa mão:
 
 Chame a gente no WhatsApp contando se é show, festa, retiro ou encontro, a cidade e a data, que
 alinhamos tudo antes de confirmar.
+
+{% include post-convite.html %}
 
 ## O cronograma que não falha
 

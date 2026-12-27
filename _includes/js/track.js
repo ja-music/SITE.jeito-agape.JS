@@ -21,7 +21,7 @@
     else if (href.indexOf('soundcloud.com') > -1 || href.indexOf('deezer.com') > -1 || href.indexOf('music.apple.com') > -1) gtag('event', 'streaming_click', Object.assign({ event_category: 'streaming' }, p));
     else if (href.indexOf('instagram.com') > -1) gtag('event', 'instagram_click', Object.assign({ event_category: 'social' }, p));
     else if (href.indexOf('tiktok.com') > -1) gtag('event', 'tiktok_click', Object.assign({ event_category: 'social' }, p));
-    else if (a.hasAttribute('download')) gtag('event', 'wallpaper_download', Object.assign({ event_category: 'conteudo' }, p));
+    else if (a.hasAttribute('download')) gtag('event', 'wallpaper_download', Object.assign({ event_category: 'conteudo', file_name: a.getAttribute('download') }, p)); // file_name = dimensão "Nome do arquivo" do GA4
     else if (/^https?:\/\//.test(href) && href.indexOf(location.host) === -1) gtag('event', 'outbound_click', Object.assign({ event_category: 'outbound' }, p));
   });
   // play nas Sessions (home → sessions_play) e no vídeo dos posts (→ video_play): botões, não links.
