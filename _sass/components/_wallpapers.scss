@@ -149,11 +149,33 @@ transition: background 0.3s;
 background: #d4365a;
   }
 
-  /* Mobile: always show download button */
-  @media (max-width: 639px) {
+  // Celular e telas de toque: o botão fica embaixo da arte, sem cobrir o nome dela
+  @media (max-width: 639px), (hover: none) {
 .wp-overlay {
+  position: static;
   opacity: 1;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.6) 0%, transparent 40%);
+  background: none;
 }
   }
   .wp-download svg { width: 1rem; height: 1rem; }
+
+// Canções das artes e modo de usar
+.wp-ouvir {
+  margin-bottom: 3rem;
+  padding: 2rem 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  text-align: center;
+
+  h2 { font-size: 1.3rem; font-weight: 600; margin-bottom: 0.5rem; }
+  p { max-width: 38rem; margin: 0 auto 1.25rem; color: var(--text-muted); line-height: 1.7; }
+}
+.wp-ouvir__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; }
+.wp-como {
+  max-width: 42rem;
+
+  h2 { font-size: 1.3rem; font-weight: 600; margin-bottom: 0.75rem; }
+  p { color: var(--text-muted); line-height: 1.7; margin-bottom: 0.75rem; }
+  strong { color: var(--text); }
+}

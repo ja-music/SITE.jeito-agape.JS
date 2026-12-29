@@ -2,7 +2,7 @@
 layout: post
 title: "Retiro de Carnaval: o que é, como participar e como organizar na paróquia"
 titulo_seo: "Retiro de Carnaval: o que é e como organizar"
-date: 2027-01-07 05:00:00 -0300
+date: 2026-12-26 08:00:00 -0300
 author: "Beto Ferreira"
 category: "Eventos"
 servico: banda-para-retiro
@@ -35,8 +35,8 @@ seguinte, a Missa de Cinzas, para entrar na Quaresma já em caminhada.
 
 ## Como participar
 
-Procure a sua paróquia, a pastoral da juventude ou o grupo de oração a partir de novembro: as
-inscrições dos retiros fechados abrem cedo e as vagas acabam. A taxa cobre hospedagem e
+Procure o quanto antes a sua paróquia, a pastoral da juventude ou o grupo de oração: as
+inscrições dos retiros fechados costumam abrir em novembro, e as vagas acabam. A taxa cobre hospedagem e
 alimentação, e quem não pode pagar costuma encontrar ajuda. Leve roupa simples, Bíblia,
 caderno e a decisão de deixar o celular guardado.
 
@@ -56,6 +56,10 @@ A data é fixa, então o cronograma é simples de montar de trás para a frente:
 4. **Na semana**: montagem do som, passagem de som, acolhida pronta na sexta à noite ou no
    sábado de manhã.
 
+**Começando só agora?** Troque o retiro fechado pelo aberto: na própria paróquia, sem hospedagem,
+em um ou dois dias em vez de quatro. Feche primeiro a data com o pároco, depois quem prega, a
+música e o som. Um dia bem rezado vale mais que quatro montados às pressas.
+
 A programação segue a lógica de qualquer retiro, só que mais longa. Escrevemos um passo a passo
 em [como organizar um retiro de jovens](/blog/2026/11/19/como-organizar-um-retiro-de-jovens-na-paroquia/),
 e a grade de lá serve, repetida para cada dia.
@@ -68,6 +72,8 @@ dividir o repertório por dia e por momento e deixar as canções de adoração 
 [sete dicas para montar o repertório de um evento](/blog/2026/10/25/repertorio-para-eventos-de-evangelizacao/)
 valem dobrado aqui.
 
-Se a sua paróquia vai fazer retiro de Carnaval e precisa de um ministério para os quatro dias,
-[veja como servimos em retiros](/banda-para-retiro/) e fale com a gente até novembro: é a data
-que mais cedo fecha na nossa agenda.
+{% include post-convite.html %}
+
+Se a sua paróquia vai fazer retiro de Carnaval e ainda precisa de um ministério, para um dia ou
+para todos, [veja como servimos em retiros](/banda-para-retiro/) e fale com a gente o quanto
+antes, dizendo a cidade e os dias. A gente confere a agenda e responde.

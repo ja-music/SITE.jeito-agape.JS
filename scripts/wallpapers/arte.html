@@ -1,0 +1,62 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8">
+<!-- Arte dos papéis de parede das canções do Confiar. Gerar: node scripts/wallpapers/gerar.mjs
+     ?arte=confiar|alianca|infinito-amor|lugares-altos & formato=pc|smartphone
+     No celular, o terço de cima (relógio) e a faixa de baixo (atalhos) ficam sem texto. -->
+<style>
+@font-face{font-family:Inter;src:url(../../assets/fonts/inter-latin-var.woff2);font-weight:100 900}
+:root{--coracao:url(coracao.png)}
+*{margin:0;box-sizing:border-box}
+body{width:100vw;height:100vh;overflow:hidden;background:#0A0A0A;color:#fff;font-family:Inter;position:relative}
+svg.cena,.grao{position:absolute;inset:0;width:100%;height:100%}
+.grao{mix-blend-mode:overlay;opacity:.38}
+.vinheta{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,transparent 45%,rgba(0,0,0,.6) 100%)}
+.pc .vinheta{background:linear-gradient(90deg,rgba(10,10,10,.82) 0%,rgba(10,10,10,.6) 28%,transparent 52%),radial-gradient(ellipse at 60% 55%,transparent 45%,rgba(0,0,0,.6) 100%)}
+.texto{position:absolute;left:0;right:0;text-align:center}
+.smartphone .texto{top:61%}
+.pc .texto{top:50%;left:7%;right:auto;text-align:left;transform:translateY(-50%)}
+h1{font-weight:850;letter-spacing:-.045em;line-height:.95}
+.smartphone h1{font-size:148px}.smartphone.longo h1{font-size:122px}
+.pc h1{font-size:216px}
+.barra{width:3.2em;height:.24em;border-radius:.12em;background:#C53050;font-size:28px;margin:40px auto 34px}
+.pc .barra{margin:52px 0 44px;font-size:38px}
+p{font-weight:400;color:rgba(255,255,255,.82);line-height:1.45;font-size:36px}
+.pc p{font-size:46px}
+.marca{margin-top:52px;display:flex;align-items:center;justify-content:center;gap:14px;font-size:24px;font-weight:600;color:rgba(255,255,255,.62)}
+.pc .marca{justify-content:flex-start;font-size:30px;margin-top:72px}
+.marca i{width:2.6em;height:1.75em;background:#C53050;-webkit-mask:var(--coracao) center/contain no-repeat}
+</style><body><script>
+const q=new URLSearchParams(location.search),arte=q.get('arte'),f=q.get('formato'),W=innerWidth,H=innerHeight,pc=f==='pc';
+const T={'confiar':['Confiar','Entrega o leme.<br>Ele conhece o mar.'],'alianca':['Aliança','Deus conosco,<br>hoje e sempre.'],'infinito-amor':['Infinito<br>Amor','Antes de tudo,<br>você foi amado.'],'lugares-altos':['Lugares<br>Altos','Levanta os olhos.<br>Deus te espera.']}[arte];
+document.body.className=f+(T[0].includes('<br>')?' longo':'');
+const cx=pc?W*.72:W/2,cy=pc?H*.5:H*.43,u=pc?H/1440:W/1080;let s='',d='';
+let sem=7;const r=()=>(sem=(sem*16807)%2147483647)/2147483647;
+const estrelas=(n,ate)=>{let o='';for(let i=0;i<n;i++)o+=`<circle cx="${r()*W}" cy="${r()*ate}" r="${(.7+r()*1.7)*u}" fill="#fff" opacity="${.15+r()*.6}"/>`;return o};
+if(arte==='confiar'){
+  const h=pc?H*.52:H*.44;
+  d=`<linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A0A0A"/><stop offset=".72" stop-color="#3b101c"/><stop offset="1" stop-color="#C53050"/></linearGradient><linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d1f34"/><stop offset=".3" stop-color="#250b12"/><stop offset="1" stop-color="#0A0A0A"/></linearGradient><radialGradient id="s"><stop offset="0" stop-color="#ffd9c9"/><stop offset=".25" stop-color="#f08a86" stop-opacity=".75"/><stop offset="1" stop-color="#C53050" stop-opacity="0"/></radialGradient>`;
+  s=`<rect width="${W}" height="${h}" fill="url(#c)"/>${estrelas(110,h*.62)}<circle cx="${cx}" cy="${h}" r="${430*u}" fill="url(#s)"/><circle cx="${cx}" cy="${h}" r="${104*u}" fill="#fff1e8"/><rect y="${h}" width="${W}" height="${H-h}" fill="url(#m)"/>`;
+  for(let i=0;i<34;i++){const y=h+Math.pow(i/34,1.7)*(pc?H*.42:H*.17)+5*u,l=(190-i*3.4)*u*(.55+r()*.6);s+=`<rect x="${cx-l/2+(r()-.5)*46*u}" y="${y}" width="${l}" height="${(2+i*.13)*u}" rx="2" fill="#ffd9c9" opacity="${.75-i*.019}"/>`}
+  const by=h+92*u;s+=`<g transform="translate(${cx+16*u},${by}) scale(${u*1.15})" fill="#0A0A0A"><path d="M-128 0 Q0 26 128 0 Q98 58 58 60 L-58 60 Q-98 58 -128 0Z"/><rect x="-5" y="-216" width="9" height="222"/><path d="M12 -206 Q104 -112 92 -22 L12 -22Z"/><path d="M-12 -176 Q-74 -96 -70 -22 L-12 -22Z"/></g>`;
+}
+if(arte==='alianca'){
+  d=`<radialGradient id="g"><stop offset="0" stop-color="#C53050" stop-opacity=".6"/><stop offset="1" stop-color="#C53050" stop-opacity="0"/></radialGradient><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9aa9"/><stop offset=".5" stop-color="#C53050"/><stop offset="1" stop-color="#6d1526"/></linearGradient><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#cfc6c4"/><stop offset="1" stop-color="#6f6866"/></linearGradient>`;
+  const R=212*u,k=132*u,w=36*u;
+  s=`<circle cx="${cx}" cy="${cy-60*u}" r="${760*u}" fill="url(#g)"/>${estrelas(70,H)}<g transform="translate(${cx},${cy-60*u})" fill="none" stroke-width="${w}"><circle cx="${-k}" r="${R}" stroke="url(#a)"/><circle cx="${k}" r="${R}" stroke="url(#b)"/><path d="M${-k+R*Math.cos(-1.25)} ${R*Math.sin(-1.25)} A${R} ${R} 0 0 1 ${-k+R*Math.cos(-.35)} ${R*Math.sin(-.35)}" stroke="url(#a)"/></g>`;
+}
+if(arte==='infinito-amor'){
+  d=`<radialGradient id="g"><stop offset="0" stop-color="#C53050" stop-opacity=".5"/><stop offset="1" stop-color="#C53050" stop-opacity="0"/></radialGradient>`;
+  s=`<rect width="${W}" height="${H}" fill="#0d0a0b"/><circle cx="${cx}" cy="${cy-80*u}" r="${820*u}" fill="url(#g)"/>`;
+  const c='M0 34 C-14 6 -58 -6 -58 -44 C-58 -72 -20 -82 0 -50 C20 -82 58 -72 58 -44 C58 -6 14 6 0 34Z';
+  for(let i=15;i>=0;i--)s+=`<path d="${c}" transform="translate(${cx},${cy-60*u}) scale(${(1.15+i*.62+i*i*.05)*u})" fill="${i?'none':'#C53050'}" stroke="${i%2?'#e8657e':'#C53050'}" vector-effect="non-scaling-stroke" stroke-width="${3.4*u}" opacity="${i?.95-i*.055:1}"/>`;
+}
+if(arte==='lugares-altos'){
+  d=`<linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A0A0A"/><stop offset=".3" stop-color="#2a0d15"/><stop offset=".52" stop-color="#a62a45"/><stop offset=".64" stop-color="#e8a08c"/></linearGradient><radialGradient id="s"><stop offset="0" stop-color="#fff"/><stop offset=".12" stop-color="#ffe6dc" stop-opacity=".8"/><stop offset="1" stop-color="#ffd9c9" stop-opacity="0"/></radialGradient>`;
+  const base=pc?H*.62:H*.5;s=`<rect width="${W}" height="${H}" fill="url(#c)"/>${estrelas(120,H*.36)}`;
+  const px=pc?W*.72:W*.6;
+  const serra=(y,a,cor,pico,n)=>{let p=`M0 ${H} L0 ${y}`;for(let i=1;i<=n;i++){const x=W*i/n,dist=Math.abs(x-px)/W;p+=` L${x} ${y-a*Math.max(0,1-dist*(pc?3.4:2))*pico-(r()-.5)*a*.32}`}return `<path d="${p} L${W} ${H}Z" fill="${cor}"/>`};
+  s+=serra(base-20*u,300*u,'#8f2a40',1,15);
+  const ty=base-330*u;s+=`<path d="M${px-520*u} ${H} L${px-250*u} ${base+20*u} L${px-170*u} ${base-60*u} L${px-110*u} ${base-190*u} L${px-60*u} ${base-225*u} L${px} ${ty} L${px+58*u} ${base-215*u} L${px+120*u} ${base-150*u} L${px+200*u} ${base+10*u} L${px+560*u} ${H}Z" fill="#4a1522"/><path d="M${px} ${ty} L${px+58*u} ${base-215*u} L${px+120*u} ${base-150*u} L${px+200*u} ${base+10*u} L${px+90*u} ${base-20*u} L${px+34*u} ${base-150*u}Z" fill="#e8657e" opacity=".32"/><circle cx="${px}" cy="${ty-34*u}" r="${200*u}" fill="url(#s)"/><g transform="translate(${px},${ty})" fill="#fff"><rect x="${-3.5*u}" y="${-84*u}" width="${7*u}" height="${88*u}"/><rect x="${-25*u}" y="${-60*u}" width="${50*u}" height="${7*u}"/></g>`;
+  s+=serra(base+95*u,130*u,'#220b11',.5,19)+serra(base+215*u,90*u,'#0A0A0A',.3,23);
+}
+document.body.insertAdjacentHTML('beforeend',`<svg class="cena" viewBox="0 0 ${W} ${H}"><defs>${d}</defs>${s}</svg><svg class="grao"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  .9 .9 0 0 -.45"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg><div class="vinheta"></div><div class="texto"><h1>${T[0]}</h1><div class="barra"></div><p>${T[1]}</p><div class="marca"><i></i>@jeitoagape</div></div>`);
+</script>
