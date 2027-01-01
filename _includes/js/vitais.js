@@ -1,12 +1,11 @@
 // Velocidade medida nos aparelhos dos visitantes (Core Web Vitals): LCP, INP e CLS desta página, enviados ao GA4
 // uma vez, quando a aba sai de vista. Com ~100 visitas por mês o CrUX do Google não tem dado de campo do site; este é.
 // Evento web_vital: metric_name (LCP|INP|CLS), metric_value (ms; CLS sem unidade), metric_rating (good |
-// needs-improvement | poor, limites do web.dev), metric_element (tag.classe do elemento), abertura (sim|nao: a página
-// abriu com a abertura da home tocando). Em dev não há GA4: os eventos ficam na fila do dataLayer e nada sai.
+// needs-improvement | poor, limites do web.dev), metric_element (tag.classe do elemento). Em dev não há GA4: os eventos ficam na fila do dataLayer e nada sai.
 (function () {
   var P = window.PerformanceObserver, tipos = P && P.supportedEntryTypes;
   if (!tipos) return;
-  var m = {}, enviado = false, abertura = document.documentElement.classList.contains('tem-abertura') ? 'sim' : 'nao';
+  var m = {}, enviado = false;
   var limites = { LCP: [2500, 4000], INP: [200, 500], CLS: [0.1, 0.25] };
   function nome(el) {
     if (!el || !el.tagName) return '';
@@ -35,7 +34,7 @@
     enviado = true;
     Object.keys(m).forEach(function (k) {
       var v = m[k].v, r = v <= limites[k][0] ? 'good' : v <= limites[k][1] ? 'needs-improvement' : 'poor';
-      gtag('event', 'web_vital', { metric_name: k, metric_value: k === 'CLS' ? Math.round(v * 1000) / 1000 : Math.round(v), metric_rating: r, metric_element: m[k].el, abertura: abertura, page_path: location.pathname, non_interaction: true, transport_type: 'beacon' });
+      gtag('event', 'web_vital', { metric_name: k, metric_value: k === 'CLS' ? Math.round(v * 1000) / 1000 : Math.round(v), metric_rating: r, metric_element: m[k].el, page_path: location.pathname, non_interaction: true, transport_type: 'beacon' });
     });
   }
   document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') enviar(); });
