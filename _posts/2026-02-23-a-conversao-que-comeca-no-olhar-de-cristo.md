@@ -94,6 +94,8 @@ Porque o que nos espera não é uma visão distante de Deus. O que nos espera é
 
 E isso é mais do que qualquer um de nós poderia esperar.
 
+Quer entender melhor esse tempo? Veja [o que é a Quaresma, as datas e como viver os 40 dias](/blog/2026/02/18/quaresma-tempo-de-conversao/).
+
 <div class="refs-section">
 <h2>Referências e aprofundamento</h2>
 <div class="refs-grid">

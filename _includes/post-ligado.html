@@ -1,0 +1,10 @@
+{%- comment -%}
+Parágrafo com link para outro texto do blog que pode ainda não ter saído (post agendado): só aparece depois que
+ele é publicado, então nunca vira link quebrado. O cron diário refaz o site e o parágrafo entra sozinho.
+Uso no Markdown (linha em branco antes e depois):
+{% raw %}{% include post-ligado.html url="/blog/2027/01/14/o-que-cantar-na-quaresma/" antes="Canta na Missa? Veja" texto="o que muda na música da Quaresma" %}{% endraw %}
+{%- endcomment -%}
+{%- assign ligado = site.posts | where: "url", include.url | first -%}
+{%- if ligado %}
+<p>{{ include.antes }} <a href="{{ ligado.url }}">{{ include.texto }}</a>.</p>
+{%- endif %}

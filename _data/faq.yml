@@ -382,3 +382,123 @@
   resposta: >-
     Em cerca de uma hora e meia: acolhida, louvor, Palavra e pregação, oração com silêncio e
     pedidos, partilha ou testemunho, avisos e envio.
+
+# ---- Blog, revisão de 26/12/2026: EAC, programação da festa, música na Quaresma, pastoral, Quaresma e Semana Santa. ----
+- id: ev-eac-o-que-e
+  pergunta: "O que é EAC na Igreja Católica?"
+  resposta: >-
+    EAC é o Encontro de Adolescentes com Cristo, um movimento católico que começa com um
+    retiro na paróquia e segue com encontros ao longo do ano. É preparado por adolescentes que
+    já participaram, com o apoio de casais e adultos da comunidade.
+
+- id: ev-eac-idade
+  pergunta: "Qual é a idade para fazer o EAC?"
+  resposta: >-
+    Em geral, de 12 ou 13 a 17 anos. Cada paróquia define a sua faixa, então confirme na
+    secretaria antes da inscrição. Menores de idade precisam da autorização dos responsáveis.
+
+- id: ev-eac-ejc-diferenca
+  pergunta: "Qual é a diferença entre EAC, EJC e ECC?"
+  resposta: >-
+    O público. O EAC é para adolescentes, o EJC é para jovens e o ECC é para casais. O ECC
+    veio primeiro, em 1970, e inspirou os encontros de jovens e de adolescentes.
+
+- id: ev-programacao-o-que-tem
+  pergunta: "O que tem na programação de uma festa de padroeiro?"
+  resposta: >-
+    A novena, a Missa solene e a procissão no dia do santo, e a parte festiva, com barracas,
+    almoço e noite de louvor. A programação diz o dia, a hora, o local e quem é responsável
+    por cada momento.
+
+- id: ev-programacao-horarios
+  pergunta: "Que horário colocar na novena e na Missa da festa?"
+  resposta: >-
+    O que a comunidade já conhece. O mais importante é manter a mesma hora em todas as noites
+    da novena. No dia do santo, deixe um intervalo entre a procissão, a Missa e a noite de
+    louvor, para acolher e trocar o palco.
+
+- id: ev-programacao-cartaz
+  pergunta: "O que escrever no cartaz da festa do padroeiro?"
+  resposta: >-
+    Nome do padroeiro, paróquia e cidade, datas e horários da novena, da procissão e da Missa
+    solene, o que vai ter na festa, endereço completo, valor da entrada ou aviso de entrada
+    livre e um telefone.
+
+- id: musica-quaresma-aleluia
+  pergunta: "Por que não se canta o Aleluia na Quaresma?"
+  resposta: >-
+    Porque a Igreja guarda o Aleluia, canto de alegria pascal, para a Vigília da Páscoa. Na
+    Quaresma, a aclamação antes do Evangelho é outra, indicada no Lecionário, até nas
+    solenidades e festas.
+
+- id: musica-quaresma-instrumentos
+  pergunta: "Pode tocar violão e bateria na Quaresma?"
+  resposta: >-
+    Os instrumentos são permitidos só para sustentar o canto, sem solos nem música de fundo
+    (IGMR 313). As exceções são o 4º domingo da Quaresma, as solenidades e as festas. O violão
+    acompanha com sobriedade; sobre a bateria, combine com o pároco.
+
+- id: musica-quaresma-gloria
+  pergunta: "Canta-se o Glória na Quaresma?"
+  resposta: >-
+    Nos domingos da Quaresma, não. Ele volta nas solenidades e festas que caem nesse tempo,
+    como São José, em 19 de março, e na Missa da Ceia do Senhor, na Quinta-feira Santa.
+
+- id: ministerio-pastoral-o-que-e
+  pergunta: "O que é a pastoral da música?"
+  resposta: >-
+    É a equipe que cuida do canto em toda a paróquia: reúne os grupos de música, organiza a
+    escala das Missas, cuida da formação e conversa com o pároco e com a equipe de liturgia.
+
+- id: ministerio-pastoral-diferenca
+  pergunta: "Qual é a diferença entre pastoral da música e ministério de música?"
+  resposta: >-
+    O ministério é um grupo que canta e toca junto. A pastoral une todos os grupos da
+    paróquia, com repertório, escala e formação em comum. Os nomes podem mudar de uma diocese
+    para outra.
+
+- id: ministerio-dia-do-musico
+  pergunta: "Quando é o dia de quem serve na música da Igreja?"
+  resposta: >-
+    A data mais lembrada é 22 de novembro, dia de Santa Cecília, padroeira dos músicos. Muitas
+    paróquias aproveitam para rezar por quem canta e toca e abençoar os grupos.
+
+- id: fe-quaresma-quando
+  pergunta: "Quando começa e quando termina a Quaresma em 2027?"
+  resposta: >-
+    Começa na Quarta-feira de Cinzas, 10 de fevereiro, e termina na Quinta-feira Santa, 25 de
+    março, antes da Missa da Ceia do Senhor. A Páscoa é em 28 de março.
+
+- id: fe-quaresma-jejum
+  pergunta: "Quem precisa fazer jejum na Quaresma?"
+  resposta: >-
+    Os católicos de 18 a 59 anos, na Quarta-feira de Cinzas e na Sexta-feira Santa, com uma só
+    refeição completa no dia. Quem está doente ou precisa se alimentar por causa de um
+    tratamento cuida primeiro da saúde.
+
+- id: fe-quaresma-carne
+  pergunta: "Pode comer carne nas sextas-feiras da Quaresma?"
+  resposta: >-
+    A regra geral da Igreja é a abstinência de carne às sextas, a partir dos 14 anos. A
+    conferência dos bispos pode permitir outra penitência no lugar, como uma obra de caridade.
+    Na Quarta-feira de Cinzas e na Sexta-feira Santa, guarde a abstinência; na dúvida, fale
+    com o seu pároco.
+
+- id: fe-semana-santa-quando
+  pergunta: "Quando é a Semana Santa em 2027?"
+  resposta: >-
+    De 21 de março, Domingo de Ramos, a 28 de março, Domingo de Páscoa. A Quinta-feira Santa é
+    dia 25 e a Sexta-feira Santa, dia 26.
+
+- id: fe-semana-santa-triduo
+  pergunta: "O que é o Tríduo Pascal?"
+  resposta: >-
+    São os três dias centrais do ano da Igreja. Começa com a Missa da Ceia do Senhor, na noite
+    da Quinta-feira Santa, passa pela Paixão, na sexta, e pela Vigília Pascal, e termina no
+    Domingo de Páscoa.
+
+- id: fe-semana-santa-vigilia
+  pergunta: "A que horas começa a Vigília Pascal?"
+  resposta: >-
+    Depois do anoitecer do Sábado Santo. A Igreja pede que ela não comece antes de a noite
+    cair e termine antes do amanhecer do domingo. Confira o horário na sua paróquia.

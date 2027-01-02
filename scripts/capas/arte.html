@@ -1,0 +1,44 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8">
+<!-- Capas ilustradas do blog, na linguagem dos papéis de parede (preto, vinho e rosé), sem texto.
+     Gerar: node scripts/capas/gerar.mjs   ?arte=eac|programacao-da-festa|cantos-da-quaresma|pastoral-da-musica|semana-santa -->
+<style>*{margin:0}body{width:100vw;height:100vh;overflow:hidden;background:#0A0A0A;position:relative}svg{position:absolute;inset:0;width:100%;height:100%}.grao{mix-blend-mode:overlay;opacity:.34}</style><body><script>
+const arte=new URLSearchParams(location.search).get('arte');
+let sem=11;const r=()=>(sem=(sem*16807)%2147483647)/2147483647;
+const estrelas=(n,ate)=>Array.from({length:n},()=>`<circle cx="${r()*1920}" cy="${r()*ate}" r="${.8+r()*2}" fill="#fff" opacity="${.15+r()*.55}"/>`).join('');
+const d=`<linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A0A0A"/><stop offset=".45" stop-color="#3b101c"/><stop offset=".78" stop-color="#C53050"/><stop offset="1" stop-color="#f0a595"/></linearGradient>
+<linearGradient id="noite" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A0A0A"/><stop offset="1" stop-color="#4a1522"/></linearGradient>
+<radialGradient id="luz"><stop offset="0" stop-color="#fff1e8"/><stop offset=".18" stop-color="#ffd9c9" stop-opacity=".8"/><stop offset="1" stop-color="#C53050" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo"><stop offset="0" stop-color="#C53050" stop-opacity=".65"/><stop offset="1" stop-color="#C53050" stop-opacity="0"/></radialGradient>
+<linearGradient id="chama" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C53050"/><stop offset=".6" stop-color="#ffb59c"/><stop offset="1" stop-color="#fff6ee"/></linearGradient>`;
+const pessoa=(x,y,k,cor)=>`<g transform="translate(${x},${y}) scale(${k})" fill="${cor}"><circle cy="-150" r="34"/><path d="M-50 0 L-46 -72 Q-44 -108 0 -108 Q44 -108 46 -72 L50 0Z"/></g>`;
+const cruz=(x,y,h,l,e,cor)=>`<g transform="translate(${x},${y})" fill="${cor}"><rect x="${-e/2}" y="${-h}" width="${e}" height="${h}"/><rect x="${-l/2}" y="${-h*.74}" width="${l}" height="${e}"/></g>`;
+let s='';
+if(arte==='eac'){ // roda em volta da fogueira
+  s=`<rect width="1920" height="1080" fill="url(#noite)"/>${estrelas(150,620)}<path d="M0 760 L260 610 L520 730 L820 560 L1130 720 L1420 590 L1920 750 V1080 H0Z" fill="#1c090f"/><rect y="800" width="1920" height="280" fill="#12070a"/><circle cx="960" cy="770" r="560" fill="url(#halo)"/><circle cx="960" cy="760" r="260" fill="url(#luz)" opacity=".85"/>`;
+  for(const [x,y,k] of [[640,770,.8],[775,735,.74],[1145,735,.74],[1280,770,.8]])s+=pessoa(x,y+40,k,'#5b1b2a');
+  s+=`<path d="M960 560 C1010 650 1060 690 1040 780 C1030 840 890 840 880 780 C865 700 930 670 960 560Z" fill="url(#chama)"/><path d="M962 660 C985 710 1005 730 996 780 C990 815 930 815 924 780 C918 740 950 720 962 660Z" fill="#fff6ee"/><g stroke="#3a1218" stroke-width="30" stroke-linecap="round"><path d="M850 860 L1070 810"/><path d="M1070 860 L850 810"/></g>`;
+  for(const [x,y,k] of [[430,1060,1.45],[690,1085,1.6],[1230,1085,1.6],[1490,1060,1.45]])s+=pessoa(x,y+40,k,'#0A0A0A');
+}
+if(arte==='programacao-da-festa'){ // igreja e bandeirinhas
+  s=`<rect width="1920" height="1080" fill="url(#ceu)"/>${estrelas(90,360)}<circle cx="960" cy="800" r="640" fill="url(#luz)" opacity=".75"/><path d="M0 900 Q480 830 960 850 T1920 890 V1080 H0Z" fill="#1c090f"/>
+  <g fill="#0f0609"><rect x="780" y="560" width="360" height="330"/><path d="M750 566 L960 410 L1170 566Z"/><rect x="900" y="330" width="120" height="180"/><path d="M885 336 L960 215 L1035 336Z"/><rect x="956" y="135" width="8" height="84"/><rect x="934" y="158" width="52" height="8"/></g>
+  <g fill="#ffd9c9"><path d="M915 890 V760 Q915 715 960 715 Q1005 715 1005 760 V890Z"/><circle cx="960" cy="615" r="36"/><path d="M935 465 V420 Q935 395 960 395 Q985 395 985 420 V465Z"/></g>`;
+  const cor=['#C53050','#fff1e8','#e8657e','#ffd9c9','#8f2a40'];
+  for(const [x0,y0,x1,y1,b] of [[-40,120,958,240,150],[962,240,1960,120,150],[-40,330,756,560,110],[1164,560,1960,330,110]]){const P=t=>[(1-t)*x0+t*x1,(1-t)*y0+t*y1+4*b*t*(1-t)];let l='';for(let i=0;i<=40;i++){const p=P(i/40);l+=(i?'L':'M')+p.join(' ')}s+=`<path d="${l}" fill="none" stroke="#fff1e8" stroke-opacity=".6" stroke-width="3"/>`;for(let i=1;i<13;i++){const [x,y]=P(i/13);s+=`<path d="M${x-25} ${y} h50 v64 l-25 -20 l-25 20Z" fill="${cor[i%5]}"/>`}}
+}
+if(arte==='cantos-da-quaresma'){ // violão em silêncio, cruz ao fundo
+  s=`<rect width="1920" height="1080" fill="url(#noite)"/><circle cx="1280" cy="430" r="620" fill="url(#halo)"/><circle cx="1280" cy="400" r="330" fill="url(#luz)" opacity=".7"/><path d="M0 860 Q700 770 1280 790 T1920 830 V1080 H0Z" fill="#12070a"/>${cruz(1280,800,560,330,34,'#0f0609')}
+  <g transform="translate(610,640) rotate(-24)"><rect x="-22" y="-560" width="44" height="430" fill="#2a0d15"/><path d="M-34 -640 H34 L28 -550 H-28Z" fill="#3b101c"/><path d="M0 -190 C95 -190 135 -130 118 -60 C108 -15 118 5 146 50 C196 135 130 262 0 262 C-130 262 -196 135 -146 50 C-118 5 -108 -15 -118 -60 C-135 -130 -95 -190 0 -190Z" fill="#8f2a40" stroke="#e8657e" stroke-width="7"/><circle cy="10" r="56" fill="#12070a" stroke="#ffd9c9" stroke-width="6"/><rect x="-62" y="142" width="124" height="20" rx="6" fill="#2a0d15"/>${[-13,-8,-3,3,8,13].map(x=>`<path d="M${x} -620 L${x*1.3} 150" stroke="#ffd9c9" stroke-width="2" opacity=".8"/>`).join('')}</g>`;
+}
+if(arte==='pastoral-da-musica'){ // vozes diferentes, uma onda só
+  s=`<rect width="1920" height="1080" fill="#0d0a0b"/><circle cx="960" cy="540" r="860" fill="url(#halo)" opacity=".8"/>`;
+  const c=['#fff1e8','#ffd9c9','#e8657e','#C53050','#8f2a40'];
+  for(let k=0;k<15;k++){let p='';for(let x=0;x<=1920;x+=12){const t=x/1920,ab=Math.pow(1-t,1.6),y=540+(k-7)*62*ab+Math.sin(t*9+k*.75)*(70*ab+4)+Math.sin(t*6.2)*46*t;p+=(x?'L':'M')+x+' '+y}s+=`<path d="${p}" fill="none" stroke="${c[k%5]}" stroke-width="${4+k%3*1.6}" opacity="${.9-(k%4)*.13}"/>`}
+  s+=`<circle cx="1920" cy="545" r="420" fill="url(#luz)" opacity=".85"/>`;
+}
+if(arte==='semana-santa'){ // o sepulcro vazio, a pedra afastada e as três cruzes
+  s=`<rect width="1920" height="1080" fill="url(#ceu)"/>${estrelas(110,330)}<circle cx="560" cy="640" r="520" fill="url(#luz)" opacity=".7"/><path d="M0 800 Q300 640 560 640 Q820 640 1120 830 V1080 H0Z" fill="#2a0d15"/>${cruz(560,650,330,196,20,'#12070a')}${cruz(390,690,230,136,15,'#12070a')}${cruz(730,690,230,136,15,'#12070a')}
+  <path d="M900 1080 Q940 700 1200 560 Q1420 450 1650 560 Q1860 660 1920 860 V1080Z" fill="#12070a"/><circle cx="1360" cy="850" r="400" fill="url(#halo)"/><path d="M1220 1000 V840 Q1220 700 1360 700 Q1500 700 1500 840 V1000Z" fill="#fff1e8"/><path d="M1220 1000 V840 Q1220 700 1360 700 Q1500 700 1500 840 V1000Z" fill="url(#chama)" opacity=".45"/><circle cx="1625" cy="868" r="146" fill="#3b101c" stroke="#8f2a40" stroke-width="8"/><path d="M0 990 Q900 940 1920 1000 V1080 H0Z" fill="#0A0A0A"/><path d="M1220 994 L1500 994 L1650 1080 H1040Z" fill="#C53050" opacity=".16"/>`;
+}
+document.body.insertAdjacentHTML('beforeend',`<svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice"><defs>${d}</defs>${s}</svg><svg class="grao"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  .9 .9 0 0 -.45"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>`);
+</script>

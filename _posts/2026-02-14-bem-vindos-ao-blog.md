@@ -11,26 +11,27 @@ description: "Nasce um novo canal de evangelização! Conheça o blog do Jeito �
 
 É com imensa alegria que apresentamos a vocês o **Blog do Jeito Ágape** — um novo canal de evangelização do nosso ministério.
 
-Há 16 anos levamos o amor de Deus através da música, percorrendo mais de **500 missões** por centenas de cidades e paróquias. Agora, queremos ir além dos palcos e dos microfones. Este blog nasce como mais uma forma de **alcançar corações**, de estar presente na sua semana, na sua rotina, no seu dia a dia de fé.
+Desde 2010 levamos o amor de Deus através da música, percorrendo mais de **500 missões** em mais de 100 cidades. Agora, queremos ir além dos palcos e dos microfones. Este blog nasce como mais uma forma de **alcançar corações**, de estar presente na sua semana, na sua rotina, no seu dia a dia de fé.
 
 ## Evangelização gratuita — sem vender nada, só compartilhar
 
-E antes de qualquer coisa, precisamos deixar algo muito claro: **este blog não tem nenhum interesse comercial**. Não vamos vender cursos, não vamos empurrar produtos, não vamos pedir dinheiro. Nada disso.
+E antes de qualquer coisa, precisamos deixar algo muito claro: **aqui ninguém vai vender nada para você**. Não vamos vender cursos, não vamos empurrar produtos, não vamos pedir dinheiro. O que você vai encontrar, em alguns textos, é o convite para o Jeito Ágape servir na sua comunidade, porque essa é a nossa missão.
 
 Nossa reta intenção: **compartilhar a Palavra de Deus e a doutrina católica de forma simples, acessível e divertida.**
 
 > *"De graça recebestes, de graça dai."* — Mateus 10, 8
 
-Queremos que você entre aqui e saia com o coração mais leve, a fé mais firme e um sorriso no rosto. Sem letras miúdas, sem segundas intenções. Só o Evangelho vivido no dia a dia.
+Queremos que você entre aqui e saia com o coração mais leve, a fé mais firme e um sorriso no rosto. Só o Evangelho vivido no dia a dia.
 
 ## Um espaço para alimentar a alma
 
 Aqui você vai encontrar muito mais do que notícias do ministério. Este é um espaço pensado para **nutrir sua vida espiritual**:
 
-- **Testemunhos** reais de pessoas que tiveram suas vidas transformadas pelo encontro com Cristo
-- **Teologia católica** acessível — a riqueza da doutrina da Igreja explicada de um jeito simples, leve e divertido
-- **Reflexões sobre nossas músicas** — o que cada letra significa, para qual momento da fé ela foi escrita e como ela pode te acompanhar no seu caminho
-- **Textos de convidados especiais** — pessoas que vivem e respiram a fé, e que vão compartilhar suas experiências e sabedoria com vocês
+- **Fé no dia a dia**, com a doutrina da Igreja explicada de um jeito simples. Comece por [o que é a Quaresma](/blog/2026/02/18/quaresma-tempo-de-conversao/) ou pela reflexão sobre [Zaqueu e o olhar de Cristo](/blog/2026/02/23/a-conversao-que-comeca-no-olhar-de-cristo/).
+- **Música católica**: [o que é um ministério de música](/blog/2026/10/03/o-que-e-ministerio-de-musica-catolica/) e [como montar o repertório de um evento](/blog/2026/10/25/repertorio-para-eventos-de-evangelizacao/).
+- **Guias para quem serve na paróquia**: [como organizar a festa do padroeiro](/blog/2026/07/19/como-organizar-festa-do-padroeiro/), [um retiro de jovens](/blog/2026/11/19/como-organizar-um-retiro-de-jovens-na-paroquia/) e [o que é o EJC](/blog/2026/11/05/o-que-e-ejc-encontro-de-jovens-com-cristo/).
+
+Também queremos contar as histórias das nossas canções e de quem caminhou com a gente. Se você tem uma para partilhar, [escreva para nós](/contato/).
 
 ## Ser Sal e Luz
 

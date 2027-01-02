@@ -86,3 +86,5 @@ dias. É nesse intervalo que o jovem decide se volta.
 
 Se a sua paróquia já organiza retiros, conta pra gente o que funciona aí. As melhores
 respostas viram os próximos textos.
+
+{% include post-ligado.html url="/blog/2026/12/30/o-que-e-eac-encontro-de-adolescentes-com-cristo/" antes="Se o grupo é mais novo, de 12 ou 13 a 17 anos, conheça" texto="o EAC, o Encontro de Adolescentes com Cristo" %}
